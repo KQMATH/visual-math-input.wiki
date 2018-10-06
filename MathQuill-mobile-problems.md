@@ -2,7 +2,7 @@ Following are the results from the conducted mobile tests. The tests are based o
 
 | Mobile type | OS           | MathQuill build | Summary      | Problems encountered |
 | ----------- | ------------ | --------------- | ------------ | -------------------- |
-| iPhone 6s   | iOS 12.0     | Master [23a0e88](https://github.com/mathquill/mathquill/commit/23a0e88c80c79514ffc30ead490bd880306bce2a) | Functional | <ul><li>If **3D touch** is invoked, the input field turns unresponsive.</li><li>If **emojis** are used, input turns not responsive. Further, it is hard to make the input field unselected. </li></ul>|
+| iPhone 6s   | iOS 12.0     | Master [23a0e88](https://github.com/mathquill/mathquill/commit/23a0e88c80c79514ffc30ead490bd880306bce2a) | Functional | <ul><li>If **3D touch** is invoked, the input field turns unresponsive.</li><li>If **emojis** are (mistakenly) used, input turns not responsive. Further, it is hard to make the input field unselected. </li></ul>|
 | Samsung Galaxy S6 | Android Oreo 8.0 | Master [23a0e88](https://github.com/mathquill/mathquill/commit/23a0e88c80c79514ffc30ead490bd880306bce2a) | Functional |  |
 | Samsung Galaxy S7 | Android Oreo 8.0 | Master [23a0e88](https://github.com/mathquill/mathquill/commit/23a0e88c80c79514ffc30ead490bd880306bce2a) | Functional |  |
 
