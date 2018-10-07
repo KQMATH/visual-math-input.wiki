@@ -7,6 +7,7 @@ Following are the results from the conducted mobile tests. The tests are based o
   <th>OS(s)</th>
   <th>Browser(s)</th>
   <th>Severity</th>
+  <th>Status</th>
   <tr>
     <td rowspan="2">On initial input focus/select, the screen is zoomed way to close inn on the input field.</td>
     <td rowspan="2">Master <a href="https://github.com/mathquill/mathquill/commit/23a0e88c80c79514ffc30ead490bd880306bce2a">23a0e88</a> 06.10.2018</td>
@@ -14,6 +15,7 @@ Following are the results from the conducted mobile tests. The tests are based o
     <td>Android Oreo 8.0</td>
     <td>Mozilla Firefox</td>
     <td rowspan="2">Low</td>
+    <td rowspan="2">Unresolved</td>
     </tr>
     <tr>
     <td>Samsung Galaxy S7</td>
@@ -26,14 +28,16 @@ Following are the results from the conducted mobile tests. The tests are based o
     <td>iOS 12.0</td>
     <td>Safari</td>
     <td>Moderate</td>
+    <td>Unresolved</td>
   </tr>
   <tr>
     <td>If <b>emojis</b> are used (not intentionally), input turns non-responsive. Further, it is hard/impossimbl to make the input field unselected and hide the keyboard without a page reload.</td>
     <td>Master <a href="https://github.com/mathquill/mathquill/commit/23a0e88c80c79514ffc30ead490bd880306bce2a"> 23a0e88</a> 06.10.2018</td>
     <td>iPhone 6s</td>
     <td>iOS 12.0</td>
-    <td> Safari </td>
-    <td> Moderate </td>
+    <td>Safari</td>
+    <td>Moderate</td>
+    <td>Unresolved</td>
   </tr>
   <tr>
     <td rowspan="2">Sporadically (about 50%) unresponsive input field on initial input focus/selection.</td>
@@ -42,6 +46,7 @@ Following are the results from the conducted mobile tests. The tests are based o
     <td>Android Oreo 8.0</td>
     <td>Chrome</td>
     <td rowspan="2">Severe</td>
+    <td rowspan="2">Resolved in latest version (06.10.2018).</td>
     </tr>
     <tr>
     <td>Samsung Galaxy S7</td>
